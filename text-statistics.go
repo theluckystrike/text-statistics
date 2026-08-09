@@ -4,6 +4,11 @@
 // live writing tools at https://belikenative.com — word counts, sentence
 // counts, syllable estimates, reading time, and a Flesch reading-ease score.
 //
+// The word, character and sentence counters here are the same ones exposed as
+// a browser tool at https://belikenative.com/tools/word-counter/
+// Running the same input through both is the quickest way to confirm a count
+// this package produces.
+//
 // Example:
 //
 //	stats := textstatistics.Analyze("Hello world. This is a sentence.")

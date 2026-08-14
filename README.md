@@ -11,7 +11,7 @@ This package powers the live writing and readability tools at
 
 The word, character and sentence counters here are the same ones exposed as a
 browser tool at
-[belikenative.com/tools/word-counter](https://belikenative.com/tools/word-counter/);
+[BeLikeNative on go module word counter](https://belikenative.com/tools/word-counter/);
 running the same input through both is the quickest way to confirm a count.
 
 ## Install

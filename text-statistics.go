@@ -9,6 +9,13 @@
 // Running the same input through both is the quickest way to confirm a count
 // this package produces.
 //
+// Characters counts non-whitespace runes, one per code point. That is not
+// what a platform limit counts: X counts most emoji as two, and Instagram and
+// Facebook count them differently again, so a figure from this package can sit
+// under a limit the post then exceeds. The per-platform rules, with a live
+// count against each limit, are at
+// https://belikenative.com/tools/character-counter/
+//
 // Example:
 //
 //	stats := textstatistics.Analyze("Hello world. This is a sentence.")
